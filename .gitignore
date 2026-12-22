@@ -1,0 +1,9 @@
+# 个人凭据与本地配置永不入库
+*.local.*
+.env
+.env.*
+*credential*
+*token*
+*.p12
+*.pem
+.DS_Store
