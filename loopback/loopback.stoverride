@@ -1,4 +1,14 @@
-name: 回环
+name: 🔁 本机回环（侧载续签）
+desc: |-
+  把发往 10.7.0.1 的连接反射回本机，让 SideStore 等侧载工具
+  以为外部电脑在连接，从而在手机上装 IPA、给侧载 App 续签，
+  不用切换到 LocalDevVPN（该 App 已被苹果下架）。
+  10.7.0.1 是私有地址，流量不出手机。启用后需断开并重连 Stash 才生效。
+  侧载工具里设置：关闭 Use Local VPN，Device IP 填 10.7.0.1。
+author: Koda
+version: 1.0.0
+date: 2026-12-23
+
 tun:
   loopback-address:
     - 10.7.0.1
